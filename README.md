@@ -38,7 +38,9 @@ Start the server
   python app.py
 ```
 
-Open your browser and visit `http://127.0.0.1:5000`## Roadmap
+Open your browser and visit `http://127.0.0.1:5000`
+
+## Roadmap
 
 - Add database integration (SQLite / PostgreSQL) for persistent job storage
 - Implement an interactive job application modal and form submission
