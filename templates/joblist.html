@@ -1,0 +1,19 @@
+<div style="margin-bottom: 20px;" class="border-bottom d-flex pb-3">
+    <div class="flex-grow-1">
+        <h3 id="job-heading" class="p4">
+                    {{job['name']}}
+            <small class="text-muted lead">{{job['location']}}</small>
+        </h3>
+    {% if 'salary' in job %}
+    <h4 class="lead">
+        {{job['salary']}}
+    </h4>
+    {% endif %}
+    </div>
+    <div style="padding-right: 10px;">
+        <button type="button" class="btn btn-outline-success">Apply Now</button>
+    </div>
+    <div>
+        <button type="button" class="btn btn-outline-info">Info</button>
+    </div>
+</div>
