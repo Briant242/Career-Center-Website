@@ -1,17 +1,17 @@
 <div style="margin-bottom: 20px;" class="border-bottom d-flex flex-column flex-md-row pb-3">
     <div class="flex-grow-1">
         <h3 id="job-heading" class="p-0">
-                    {{job['name']}}
+                    {{job['title']}}
             <small class="text-muted lead">{{job['location']}}</small>
         </h3>
     {% if 'salary' in job %}
-    <h4 class="lead">
-        {{job['salary']}}
-    </h4>
+        <h4>
+            <strong>{{ job['currency'] }}</strong> <span class="lead">{{job['salary']}}</span>
+        </h4>
     {% endif %}
     </div>
     <div style="padding-right: 10px;" class=" mt-3 mt-md-0">
         <button type="button" class="btn btn-outline-success">Apply Now</button>
-        <button type="button" class="btn btn-outline-info">Info</button>
+        {% include 'info.html' %}
     </div>
 </div>
