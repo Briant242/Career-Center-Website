@@ -17,13 +17,13 @@ A clean, responsive career portal web application built with Python Flask and Bo
 Clone the project
 
 ```bash
-  git clone https://github.com
+  git clone https://github.com/Briant242/Career-Center-Website
 ```
 
 Go to the project directory
 
 ```bash
-  cd your-repo-name
+  cd Career-Center-Website
 ```
 
 Install dependencies
